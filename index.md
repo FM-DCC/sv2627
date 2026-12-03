@@ -63,6 +63,7 @@ Modelling in mCRL2 (slides [3-mCRL2](slides/3-mcrl2.pdf), 1-12). Starting the tu
 _ __12 Nov '26__: Revisiting Semantics of Timed Automata (slides [5-TA-modelling.pdf](slides/5-TA-modelling.pdf), frames 25-27). Timelocks and zeno paths (slides [5-TA-modelling.pdf](slides/5-TA-modelling.pdf), frames 28-40). Modelling extensions in Uppaal (slides [5-TA-modelling.pdf](slides/5-TA-modelling.pdf), frames 41-48).
 - __19 Nov '26__: Timed and untimed language equivalence of Timed Automata (slides [6-TA-verification.pdf](slides/6-TA-verification.pdf), frames 1-4); Timed and untimed bisimulations (slides [6-TA-verification.pdf](slides/6-TA-verification.pdf), frames 5-8); CTL in Uppaal (slides [6-TA-verification.pdf](slides/6-TA-verification.pdf), frames 9-20); example in Uppaal (slides [6-TA-verification.pdf](slides/6-TA-verification.pdf), frames 21-22).
 - __26 Nov '26__: Probabilistic transition systems (slides [7-mchains.pdf](slides/7-mchains.pdf), frames 1-10); Probabilities in Uppaal (slides [7-mchains.pdf](slides/7-mchains.pdf), frames 10-20).
+- __3 Dec '27__: Hybrid programming in Lince: syntax, exercises, random simulations, Uppaal vs. Lince ([slides online](https://docs.google.com/presentation/d/1r5QCHTOoBMSbCmaewPUdMZJIWU7JgpT9YegLffCa59A/))
 
 
 
